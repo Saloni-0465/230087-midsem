@@ -1,0 +1,63 @@
+{
+  "student_metadata": {
+    "name": "Saloni Sharma",
+    "roll_number": "230087",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-01"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Claude",
+      "model": "Claude Sonnet 4.6",
+      "provider": "Anthropic"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-01",
+      "tool_name": "Claude",
+      "model": "Claude Sonnet 4.6",
+      "purpose": "Paper reading and comprehension — understanding the core contribution of the selected ICML 2011 paper on SVMs as probabilistic models",
+      "prompt": "https://icml.cc/2011/papers/386_icmlpaper.pdf\n\nthis is the paper i selected. Does this follow all rules mentioned and is okay to choose?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Claude fetched and summarized the paper, explaining the core probabilistic model, the key theorems (Theorem 3/4 on SVM-ML equivalence), the treatment of unbalanced classes, and the link to Maximum Margin Clustering. This gave a structured overview of the paper's contributions before deeper reading.",
+      "student_verification": "Verified the summary against the paper's abstract, Section 3 (semi-parametric model), Section 4 (equivalence proof), and Section 5 (MMC connection). The theorems and their implications were cross-checked with the paper's equations directly.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-01",
+      "tool_name": "Claude",
+      "model": "Claude Sonnet 4.6",
+      "purpose": "Understanding the probabilistic model structure and how hinge loss fits into a generative framework",
+      "prompt": "Ok, help me generate the json response needed to add in github repo",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Prompted Claude to help structure the LLM usage disclosure JSON as required by the exam instructions, ensuring correct format and completeness.",
+      "student_verification": "Compared the generated JSON structure against the prescribed format in the exam document. All required fields are present and correctly formatted.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "https://icml.cc/2011/papers/386_icmlpaper.pdf\n\nthis is the paper i selected",
+      "why_important": "This was the foundational interaction that drove the entire paper comprehension process. Claude's structured breakdown of the probabilistic model, the ML-SVM equivalence theorems, and the MMC connection gave a clear map of the paper before detailed reading. It helped identify the core theoretical contribution — that the SVM is a reparametrization of an ML estimate — which is central to evaluating the paper's alignment with classical ML methods."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Ok, help me generate the json response needed to add in github repo",
+      "why_important": "Ensured that the LLM usage disclosure was correctly structured and complete as per the exam's prescribed JSON format, reducing the risk of format-related penalties."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding_acknowledged": true,
+    "signature": "Saloni Sharma",
+    "date": "2026-03-01"
+  }
+}
