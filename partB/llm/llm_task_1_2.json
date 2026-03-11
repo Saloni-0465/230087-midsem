@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_1_2",
+  "prompt": "What are the key assumptions made by the Locally Linear Support Vector Machines paper (Ladicky & Torr, ICML 2011)? What must hold for the method to work well?",
+  "llm_response_summary": "The LLM identified: (1) data lies on or near a low-dimensional manifold, (2) local neighborhoods can be approximated by linear patches, (3) the k-NN graph captures meaningful local structure, (4) the chosen kernel (e.g., RBF) is appropriate for the derived feature space. It also noted the assumption that class boundaries align with the manifold structure.",
+  "code_used_verbatim": false,
+  "student_modification": "Condensed overlapping points into distinct assumptions. Added the manifold assumption as primary and clarified that k must be chosen to balance locality vs. connectivity.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What assumptions does LL-SVM make about the data?",
+    "When does Locally Linear SVM work well? Key assumptions",
+    "List the main assumptions in the Ladicky Torr LL-SVM paper"
+  ]
+}

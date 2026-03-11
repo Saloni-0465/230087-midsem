@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_2_3",
+  "prompt": "What results does the Locally Linear Support Vector Machines paper report? How can I ensure reproducibility when replicating Ladicky & Torr 2011 experiments?",
+  "llm_response_summary": "The LLM summarized that the paper reports classification accuracy on USPS, MNIST, COIL, and possibly others, with LL-SVM outperforming standard RBF SVM and Laplacian SVM in many cases. For reproducibility: fix random seeds, use same train/test splits, report hyperparameters (k, C, gamma), and document preprocessing (e.g., normalization).",
+  "code_used_verbatim": false,
+  "student_modification": "Extracted specific accuracy numbers from the paper's tables where available. Added a reproducibility checklist: seed=42, same data splits, grid search ranges for k and C. Noted differences in our setup (e.g., subset size) and how we addressed them.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What accuracy does LL-SVM achieve in the paper?",
+    "How to reproduce Ladicky Torr LL-SVM results?",
+    "Reproducibility checklist for LL-SVM experiments"
+  ]
+}

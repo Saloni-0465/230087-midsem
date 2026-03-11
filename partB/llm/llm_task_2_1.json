@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_2_1",
+  "prompt": "Which datasets are suitable for evaluating Locally Linear Support Vector Machines (LL-SVM)? What criteria should guide dataset selection for reproducing the Ladicky & Torr 2011 results?",
+  "llm_response_summary": "The LLM suggested datasets with manifold structure: MNIST, USPS, COIL, and synthetic manifold datasets. It recommended choosing datasets where (1) data lies on a low-dimensional manifold, (2) classes have non-linear boundaries in ambient space, (3) sufficient samples for k-NN and SVM training. It mentioned checking the paper's experimental section for exact datasets used.",
+  "code_used_verbatim": false,
+  "student_modification": "Cross-referenced the paper's Section 4/5 to list the exact datasets (e.g., USPS, MNIST digits, COIL-20). Added rationale for each: USPS for handwritten digits, COIL for object pose manifolds.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What datasets did Ladicky Torr use for LL-SVM experiments?",
+    "Which datasets are good for testing manifold-based SVM?",
+    "How to choose datasets for reproducing LL-SVM results?"
+  ]
+}

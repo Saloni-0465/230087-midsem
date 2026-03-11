@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_3_1",
+  "prompt": "What is a two-component ablation study for Locally Linear Support Vector Machines? How can we ablate the locally linear component vs. the SVM component in LL-SVM?",
+  "llm_response_summary": "The LLM explained that a two-component ablation would isolate: (1) the local linear embedding / kernel construction vs. (2) the SVM classifier. Baselines: standard SVM on raw features (no local structure), SVM on LLE embeddings (no discriminative training), and full LL-SVM. Varying k or disabling local weights would ablate the local component.",
+  "code_used_verbatim": false,
+  "student_modification": "Designed three conditions: (A) RBF SVM on raw data, (B) SVM on LLE-reduced features, (C) full LL-SVM. Added a fourth: LL-SVM with k=1 (degenerate local structure) to show sensitivity. Wrote the ablation script based on this structure.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "How to ablate LL-SVM components?",
+    "Two-component ablation for Locally Linear SVM",
+    "What baselines to compare LL-SVM against?"
+  ]
+}

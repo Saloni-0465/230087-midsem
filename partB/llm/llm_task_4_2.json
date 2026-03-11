@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_4_2",
+  "prompt": "What should an LLM disclosure file contain? What format and fields are required for documenting LLM use in an academic project?",
+  "llm_response_summary": "The LLM suggested including: task/prompt used, summary of LLM response, whether code was used verbatim, how the student modified or adapted the output, timestamp, and optionally the model used. It emphasized transparency: clearly state what was generated vs. student work, and that verbatim code use should be flagged.",
+  "code_used_verbatim": false,
+  "student_modification": "Mapped the generic advice to our required JSON schema: task_tag, prompt, llm_response_summary, code_used_verbatim, student_modification, timestamp, top_5_prompts. Created one disclosure file per task as specified. Ensured all code_used_verbatim fields are false.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What to include in LLM disclosure for academic work?",
+    "Format for documenting AI/LLM use in project",
+    "LLM disclosure file structure and required fields"
+  ]
+}

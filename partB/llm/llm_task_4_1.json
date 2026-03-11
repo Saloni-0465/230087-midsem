@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_4_1",
+  "prompt": "How should I structure a report on Locally Linear Support Vector Machines (Ladicky & Torr, ICML 2011)? What sections and content are expected for a midsemester report on LL-SVM?",
+  "llm_response_summary": "The LLM suggested: Introduction (motivation, problem, contribution), Background (SVM, LLE, manifold learning), Method (LL-SVM algorithm, kernel derivation), Experiments (datasets, setup, results, ablations), Discussion (limitations, failure modes), Conclusion. It recommended including figures (accuracy curves, t-SNE of embeddings), tables (comparison with baselines), and clear reproducibility details.",
+  "code_used_verbatim": false,
+  "student_modification": "Adapted the outline to our assignment rubric (Part A: theory, Part B: implementation, Part C: analysis). Merged 'Background' and 'Method' per instructor guidelines. Added subsections for ablation and failure mode analysis as required.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "Report structure for LL-SVM midsemester project",
+    "What sections to include in LL-SVM writeup?",
+    "How to write a report on Ladicky Torr paper?"
+  ]
+}

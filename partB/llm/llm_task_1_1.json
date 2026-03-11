@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_1_1",
+  "prompt": "Explain the main algorithmic steps of the Locally Linear Support Vector Machines (LL-SVM) method from the Ladicky and Torr ICML 2011 paper. What are the key stages from input to classification?",
+  "llm_response_summary": "The LLM outlined the algorithm as: (1) construct k-nearest neighbor graph for each point, (2) compute locally linear reconstruction weights via least squares, (3) build a kernel matrix using local geometry that preserves neighborhood structure, (4) train SVM on the derived kernel. The response emphasized that LL-SVM combines LLE-style local linearity with SVM's discriminative power.",
+  "code_used_verbatim": false,
+  "student_modification": "Reorganized the steps into a clearer numbered sequence and added brief notation for the weight matrix W and kernel K. Removed some redundant phrasing from the original response.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What are the main steps of the LL-SVM algorithm?",
+    "Explain how locally linear embedding is combined with SVM in Ladicky & Torr 2011",
+    "Describe the algorithm flow of Locally Linear Support Vector Machines"
+  ]
+}

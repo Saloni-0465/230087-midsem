@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_2_2",
+  "prompt": "How do I implement Locally Linear Support Vector Machines? What are the main implementation steps for the LL-SVM algorithm from Ladicky & Torr 2011?",
+  "llm_response_summary": "The LLM described: (1) build k-NN graph (e.g., sklearn NearestNeighbors), (2) solve for reconstruction weights per point using closed-form or least squares, (3) construct kernel K from weights (e.g., K = (I-W)^T(I-W) style or Gram matrix), (4) pass kernel to SVM (e.g., sklearn SVC with precomputed kernel). It noted regularization for ill-conditioned weight systems.",
+  "code_used_verbatim": false,
+  "student_modification": "Adapted the pseudocode structure to our Python implementation. Used scipy for sparse systems and sklearn for k-NN and SVM. Adjusted kernel formula to match the paper's Eq. 3. Did not copy code verbatim.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "How to implement LL-SVM in Python?",
+    "Implementation steps for Locally Linear SVM",
+    "Code structure for Ladicky Torr LL-SVM algorithm"
+  ]
+}

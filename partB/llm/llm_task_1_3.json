@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_1_3",
+  "prompt": "What does the Locally Linear Support Vector Machines paper (Ladicky & Torr, ICML 2011) improve over standard SVM and other methods? What is novel about their approach?",
+  "llm_response_summary": "The LLM stated that LL-SVM improves upon standard SVM by incorporating manifold structure: standard SVM treats data in ambient space while LL-SVM exploits local linearity. It improves over LLE/Laplacian methods by adding discriminative SVM training. The novelty is the kernel that encodes local geometry, making the classifier aware of the underlying manifold.",
+  "code_used_verbatim": false,
+  "student_modification": "Reframed as a comparison table (standard SVM vs. LL-SVM vs. LLE-based methods). Tightened the novelty statement to focus on the kernel construction from local reconstruction weights.",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "What is novel about LL-SVM compared to standard SVM?",
+    "How does Ladicky Torr improve upon existing methods?",
+    "What does the LL-SVM paper contribute over prior work?"
+  ]
+}

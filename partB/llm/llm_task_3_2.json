@@ -1,0 +1,13 @@
+{
+  "task_tag": "task_3_2",
+  "prompt": "What are the failure modes and limitations of Locally Linear Support Vector Machines (Ladicky & Torr 2011)? When does LL-SVM perform poorly?",
+  "llm_response_summary": "The LLM listed: (1) high-dimensional sparse data where k-NN is unreliable, (2) small k causing disconnected components or overfitting to noise, (3) large k losing local structure, (4) high computational cost for large n (O(n^2) or worse for kernel), (5) sensitivity to noise in neighborhood estimation. It also mentioned that LL-SVM may fail when the manifold assumption is violated.",
+  "code_used_verbatim": false,
+  "student_modification": "Organized into 'data conditions' vs. 'hyperparameter sensitivity' vs. 'computational' failure modes. Added a concrete example: text or bag-of-words data where Euclidean k-NN is meaningless. Included our observed failure case (e.g., very small k on noisy data).",
+  "timestamp": "2026-03-07",
+  "top_5_prompts": [
+    "When does LL-SVM fail or perform poorly?",
+    "Limitations of Locally Linear Support Vector Machines",
+    "Failure modes of Ladicky Torr LL-SVM"
+  ]
+}
